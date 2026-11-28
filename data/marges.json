@@ -1,22 +1,4 @@
 {
-  "date": "2026-11-27",
-  "marges": [
-    {
-      "sport": "Basketball · NBA",
-      "match": "New York Knicks vs Miami Heat",
-      "marge": 2.86,
-      "issues": [
-        {
-          "nom": "Miami Heat",
-          "bookmaker": "BetAnything",
-          "cote": 2.5
-        },
-        {
-          "nom": "New York Knicks",
-          "bookmaker": "Betfair",
-          "cote": 1.75
-        }
-      ]
-    }
-  ]
+  "date": "2026-11-28",
+  "marges": []
 }
