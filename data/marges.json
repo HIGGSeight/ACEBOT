@@ -1,47 +1,20 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "marges": [
     {
-      "sport": "Soccer · EPL",
-      "match": "Brighton and Hove Albion vs Newcastle United",
-      "marge": 24.93,
+      "sport": "Basketball · NBA",
+      "match": "Portland Trail Blazers vs Memphis Grizzlies",
+      "marge": 4.73,
       "issues": [
         {
-          "nom": "Brighton and Hove Albion",
-          "bookmaker": "Tipico",
-          "cote": 250.0
+          "nom": "Memphis Grizzlies",
+          "bookmaker": "1xBet",
+          "cote": 3.61
         },
         {
-          "nom": "Newcastle United",
-          "bookmaker": "Pinnacle",
-          "cote": 1.5
-        },
-        {
-          "nom": "Draw",
+          "nom": "Portland Trail Blazers",
           "bookmaker": "Betfair",
-          "cote": 12.5
-        }
-      ]
-    },
-    {
-      "sport": "Soccer · EPL",
-      "match": "Fulham vs Bournemouth",
-      "marge": 10.39,
-      "issues": [
-        {
-          "nom": "Bournemouth",
-          "bookmaker": "Pinnacle",
-          "cote": 1.2
-        },
-        {
-          "nom": "Fulham",
-          "bookmaker": "Unibet (SE)",
-          "cote": 251.0
-        },
-        {
-          "nom": "Draw",
-          "bookmaker": "Unibet (SE)",
-          "cote": 17.0
+          "cote": 1.48
         }
       ]
     }
