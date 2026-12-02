@@ -1,20 +1,37 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "marges": [
     {
-      "sport": "Basketball · NBA",
-      "match": "Portland Trail Blazers vs Memphis Grizzlies",
-      "marge": 4.73,
+      "sport": "Icehockey · NHL",
+      "match": "Edmonton Oilers vs Buffalo Sabres",
+      "marge": 38.34,
       "issues": [
         {
-          "nom": "Memphis Grizzlies",
-          "bookmaker": "1xBet",
-          "cote": 3.61
+          "nom": "Buffalo Sabres",
+          "bookmaker": "Matchbook",
+          "cote": 5.5
         },
         {
-          "nom": "Portland Trail Blazers",
+          "nom": "Edmonton Oilers",
+          "bookmaker": "William Hill",
+          "cote": 2.3
+        }
+      ]
+    },
+    {
+      "sport": "Basketball · NBA",
+      "match": "Houston Rockets vs Toronto Raptors",
+      "marge": 17.73,
+      "issues": [
+        {
+          "nom": "Houston Rockets",
+          "bookmaker": "Pinnacle",
+          "cote": 1.25
+        },
+        {
+          "nom": "Toronto Raptors",
           "bookmaker": "Betfair",
-          "cote": 1.48
+          "cote": 44.0
         }
       ]
     }
