@@ -1,39 +1,4 @@
 {
-  "date": "2026-12-02",
-  "marges": [
-    {
-      "sport": "Icehockey · NHL",
-      "match": "Edmonton Oilers vs Buffalo Sabres",
-      "marge": 38.34,
-      "issues": [
-        {
-          "nom": "Buffalo Sabres",
-          "bookmaker": "Matchbook",
-          "cote": 5.5
-        },
-        {
-          "nom": "Edmonton Oilers",
-          "bookmaker": "William Hill",
-          "cote": 2.3
-        }
-      ]
-    },
-    {
-      "sport": "Basketball · NBA",
-      "match": "Houston Rockets vs Toronto Raptors",
-      "marge": 17.73,
-      "issues": [
-        {
-          "nom": "Houston Rockets",
-          "bookmaker": "Pinnacle",
-          "cote": 1.25
-        },
-        {
-          "nom": "Toronto Raptors",
-          "bookmaker": "Betfair",
-          "cote": 44.0
-        }
-      ]
-    }
-  ]
+  "date": "2026-12-03",
+  "marges": []
 }
