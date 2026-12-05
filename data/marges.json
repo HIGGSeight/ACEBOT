@@ -1,4 +1,44 @@
 {
-  "date": "2026-12-04",
-  "marges": []
+  "date": "2026-12-05",
+  "marges": [
+    {
+      "sport": "Mma · Mixed Martial Arts",
+      "match": "Mehemmedeli Osmanli vs Pavel Andrusca",
+      "marge": 15.46,
+      "issues": [
+        {
+          "nom": "Mehemmedeli Osmanli",
+          "bookmaker": "Marathon Bet",
+          "cote": 3.74
+        },
+        {
+          "nom": "Pavel Andrusca",
+          "bookmaker": "Pinnacle",
+          "cote": 1.73
+        }
+      ]
+    },
+    {
+      "sport": "Mma · Mixed Martial Arts",
+      "match": "Matthieu Duclos vs Modestino Rodrigues",
+      "marge": 2.53,
+      "issues": [
+        {
+          "nom": "Matthieu Duclos",
+          "bookmaker": "BetOnline.ag",
+          "cote": 2.11
+        },
+        {
+          "nom": "Modestino Rodrigues",
+          "bookmaker": "Matchbook",
+          "cote": 2.08
+        },
+        {
+          "nom": "Draw",
+          "bookmaker": "1xBet",
+          "cote": 50.0
+        }
+      ]
+    }
+  ]
 }
