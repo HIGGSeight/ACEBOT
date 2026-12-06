@@ -1,42 +1,47 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "marges": [
     {
-      "sport": "Mma · Mixed Martial Arts",
-      "match": "Mehemmedeli Osmanli vs Pavel Andrusca",
-      "marge": 15.46,
+      "sport": "Soccer · EPL",
+      "match": "Newcastle United vs Sunderland",
+      "marge": 14.49,
       "issues": [
         {
-          "nom": "Mehemmedeli Osmanli",
-          "bookmaker": "Marathon Bet",
-          "cote": 3.74
+          "nom": "Newcastle United",
+          "bookmaker": "Winamax (DE)",
+          "cote": 1000.0
         },
         {
-          "nom": "Pavel Andrusca",
+          "nom": "Sunderland",
           "bookmaker": "Pinnacle",
-          "cote": 1.73
+          "cote": 1.24
+        },
+        {
+          "nom": "Draw",
+          "bookmaker": "Winamax (FR)",
+          "cote": 21.0
         }
       ]
     },
     {
-      "sport": "Mma · Mixed Martial Arts",
-      "match": "Matthieu Duclos vs Modestino Rodrigues",
-      "marge": 2.53,
+      "sport": "Soccer · EPL",
+      "match": "Everton vs Fulham",
+      "marge": 14.0,
       "issues": [
         {
-          "nom": "Matthieu Duclos",
-          "bookmaker": "BetOnline.ag",
-          "cote": 2.11
+          "nom": "Everton",
+          "bookmaker": "Winamax (DE)",
+          "cote": 55.0
         },
         {
-          "nom": "Modestino Rodrigues",
-          "bookmaker": "Matchbook",
-          "cote": 2.08
+          "nom": "Fulham",
+          "bookmaker": "Winamax (DE)",
+          "cote": 65.0
         },
         {
           "nom": "Draw",
-          "bookmaker": "1xBet",
-          "cote": 50.0
+          "bookmaker": "Pinnacle",
+          "cote": 1.21
         }
       ]
     }
