@@ -4,7 +4,7 @@
     {
       "sport": "Soccer · EPL",
       "match": "Sunderland vs Nottingham Forest",
-      "marge": 3.66,
+      "marge": 3.97,
       "issues": [
         {
           "nom": "Nottingham Forest",
@@ -14,7 +14,7 @@
         {
           "nom": "Sunderland",
           "bookmaker": "Betfair",
-          "cote": 3.95
+          "cote": 4.0
         },
         {
           "nom": "Draw",
