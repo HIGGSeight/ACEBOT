@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "marges": [
     {
       "sport": "Soccer · EPL",
       "match": "Sunderland vs Nottingham Forest",
-      "marge": 4.21,
+      "marge": 3.66,
       "issues": [
         {
           "nom": "Nottingham Forest",
@@ -14,12 +14,12 @@
         {
           "nom": "Sunderland",
           "bookmaker": "Betfair",
-          "cote": 4.1
+          "cote": 3.95
         },
         {
           "nom": "Draw",
           "bookmaker": "1xBet",
-          "cote": 3.27
+          "cote": 3.31
         }
       ]
     }
