@@ -1,25 +1,37 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "marges": [
     {
-      "sport": "Soccer · EPL",
-      "match": "Sunderland vs Nottingham Forest",
-      "marge": 3.97,
+      "sport": "Basketball · NBA",
+      "match": "Oklahoma City Thunder vs Toronto Raptors",
+      "marge": 11.69,
       "issues": [
         {
-          "nom": "Nottingham Forest",
-          "bookmaker": "BetAnything",
-          "cote": 2.45
+          "nom": "Oklahoma City Thunder",
+          "bookmaker": "Pinnacle",
+          "cote": 2.74
         },
         {
-          "nom": "Sunderland",
+          "nom": "Toronto Raptors",
+          "bookmaker": "Unibet (NL)",
+          "cote": 1.93
+        }
+      ]
+    },
+    {
+      "sport": "Basketball · NBA",
+      "match": "Indiana Pacers vs Detroit Pistons",
+      "marge": 7.83,
+      "issues": [
+        {
+          "nom": "Detroit Pistons",
           "bookmaker": "Betfair",
-          "cote": 4.0
+          "cote": 2.28
         },
         {
-          "nom": "Draw",
-          "bookmaker": "1xBet",
-          "cote": 3.31
+          "nom": "Indiana Pacers",
+          "bookmaker": "Pinnacle",
+          "cote": 2.07
         }
       ]
     }
