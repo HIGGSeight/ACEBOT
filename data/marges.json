@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "marges": [
     {
-      "sport": "Basketball · NBA",
-      "match": "Oklahoma City Thunder vs Toronto Raptors",
-      "marge": 11.69,
+      "sport": "Icehockey · NHL",
+      "match": "Philadelphia Flyers vs Florida Panthers",
+      "marge": 32.22,
       "issues": [
         {
-          "nom": "Oklahoma City Thunder",
-          "bookmaker": "Pinnacle",
-          "cote": 2.74
+          "nom": "Florida Panthers",
+          "bookmaker": "Matchbook",
+          "cote": 5.4
         },
         {
-          "nom": "Toronto Raptors",
-          "bookmaker": "Unibet (NL)",
-          "cote": 1.93
+          "nom": "Philadelphia Flyers",
+          "bookmaker": "Pinnacle",
+          "cote": 2.03
         }
       ]
     },
     {
       "sport": "Basketball · NBA",
-      "match": "Indiana Pacers vs Detroit Pistons",
-      "marge": 7.83,
+      "match": "Houston Rockets vs New York Knicks",
+      "marge": 17.43,
       "issues": [
         {
-          "nom": "Detroit Pistons",
+          "nom": "Houston Rockets",
           "bookmaker": "Betfair",
-          "cote": 2.28
+          "cote": 2.88
         },
         {
-          "nom": "Indiana Pacers",
+          "nom": "New York Knicks",
           "bookmaker": "Pinnacle",
-          "cote": 2.07
+          "cote": 2.09
         }
       ]
     }
