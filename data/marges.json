@@ -1,37 +1,42 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "marges": [
     {
       "sport": "Icehockey · NHL",
-      "match": "Philadelphia Flyers vs Florida Panthers",
-      "marge": 32.22,
+      "match": "Buffalo Sabres vs Calgary Flames",
+      "marge": 7.33,
       "issues": [
         {
-          "nom": "Florida Panthers",
-          "bookmaker": "Matchbook",
-          "cote": 5.4
+          "nom": "Buffalo Sabres",
+          "bookmaker": "Winamax (DE)",
+          "cote": 1.2
         },
         {
-          "nom": "Philadelphia Flyers",
-          "bookmaker": "Pinnacle",
-          "cote": 2.03
+          "nom": "Calgary Flames",
+          "bookmaker": "Unibet (FR)",
+          "cote": 100.0
+        },
+        {
+          "nom": "Draw",
+          "bookmaker": "Coolbet",
+          "cote": 12.0
         }
       ]
     },
     {
       "sport": "Basketball · NBA",
-      "match": "Houston Rockets vs New York Knicks",
-      "marge": 17.43,
+      "match": "Cleveland Cavaliers vs San Antonio Spurs",
+      "marge": 5.36,
       "issues": [
         {
-          "nom": "Houston Rockets",
-          "bookmaker": "Betfair",
-          "cote": 2.88
+          "nom": "Cleveland Cavaliers",
+          "bookmaker": "William Hill",
+          "cote": 2.6
         },
         {
-          "nom": "New York Knicks",
+          "nom": "San Antonio Spurs",
           "bookmaker": "Pinnacle",
-          "cote": 2.09
+          "cote": 1.78
         }
       ]
     }
