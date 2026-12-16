@@ -1,44 +1,4 @@
 {
   "date": "2026-12-16",
-  "marges": [
-    {
-      "sport": "Icehockey · NHL",
-      "match": "Buffalo Sabres vs Calgary Flames",
-      "marge": 7.33,
-      "issues": [
-        {
-          "nom": "Buffalo Sabres",
-          "bookmaker": "Winamax (DE)",
-          "cote": 1.2
-        },
-        {
-          "nom": "Calgary Flames",
-          "bookmaker": "Unibet (FR)",
-          "cote": 100.0
-        },
-        {
-          "nom": "Draw",
-          "bookmaker": "Coolbet",
-          "cote": 12.0
-        }
-      ]
-    },
-    {
-      "sport": "Basketball · NBA",
-      "match": "Cleveland Cavaliers vs San Antonio Spurs",
-      "marge": 5.36,
-      "issues": [
-        {
-          "nom": "Cleveland Cavaliers",
-          "bookmaker": "William Hill",
-          "cote": 2.6
-        },
-        {
-          "nom": "San Antonio Spurs",
-          "bookmaker": "Pinnacle",
-          "cote": 1.78
-        }
-      ]
-    }
-  ]
+  "marges": []
 }
