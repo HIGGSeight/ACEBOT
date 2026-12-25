@@ -1,22 +1,4 @@
 {
-  "date": "2026-12-24",
-  "marges": [
-    {
-      "sport": "Basketball · NBA",
-      "match": "Golden State Warriors vs Denver Nuggets",
-      "marge": 3.21,
-      "issues": [
-        {
-          "nom": "Denver Nuggets",
-          "bookmaker": "Unibet (SE)",
-          "cote": 1.71
-        },
-        {
-          "nom": "Golden State Warriors",
-          "bookmaker": "1xBet",
-          "cote": 2.61
-        }
-      ]
-    }
-  ]
+  "date": "2026-12-25",
+  "marges": []
 }
