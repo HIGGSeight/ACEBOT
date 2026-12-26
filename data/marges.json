@@ -1,4 +1,27 @@
 {
-  "date": "2026-12-25",
-  "marges": []
+  "date": "2026-12-26",
+  "marges": [
+    {
+      "sport": "Soccer · EPL",
+      "match": "Fulham vs Brighton and Hove Albion",
+      "marge": 2.86,
+      "issues": [
+        {
+          "nom": "Brighton and Hove Albion",
+          "bookmaker": "1xBet",
+          "cote": 1.89
+        },
+        {
+          "nom": "Fulham",
+          "bookmaker": "Matchbook",
+          "cote": 5.2
+        },
+        {
+          "nom": "Draw",
+          "bookmaker": "Betfair",
+          "cote": 4.0
+        }
+      ]
+    }
+  ]
 }
