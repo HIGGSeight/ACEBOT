@@ -1,25 +1,47 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "marges": [
     {
       "sport": "Soccer · EPL",
-      "match": "Fulham vs Brighton and Hove Albion",
-      "marge": 2.86,
+      "match": "Coventry City vs Chelsea",
+      "marge": 18.49,
       "issues": [
         {
-          "nom": "Brighton and Hove Albion",
-          "bookmaker": "1xBet",
-          "cote": 1.89
+          "nom": "Chelsea",
+          "bookmaker": "GTbets",
+          "cote": 1.64
         },
         {
-          "nom": "Fulham",
+          "nom": "Coventry City",
           "bookmaker": "Matchbook",
-          "cote": 5.2
+          "cote": 16.0
         },
         {
           "nom": "Draw",
-          "bookmaker": "Betfair",
-          "cote": 4.0
+          "bookmaker": "Tipico",
+          "cote": 7.0
+        }
+      ]
+    },
+    {
+      "sport": "Mma · Mixed Martial Arts",
+      "match": "Yair Rodriguez vs Steve Garcia Jr.",
+      "marge": 3.17,
+      "issues": [
+        {
+          "nom": "Steve Garcia Jr.",
+          "bookmaker": "Winamax (FR)",
+          "cote": 1.98
+        },
+        {
+          "nom": "Yair Rodriguez",
+          "bookmaker": "BetOnline.ag",
+          "cote": 2.31
+        },
+        {
+          "nom": "Draw",
+          "bookmaker": "1xBet",
+          "cote": 33.0
         }
       ]
     }
