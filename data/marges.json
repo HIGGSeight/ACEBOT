@@ -1,6 +1,28 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "marges": [
+    {
+      "sport": "Soccer · EPL",
+      "match": "Brighton and Hove Albion vs Manchester United",
+      "marge": 60.64,
+      "issues": [
+        {
+          "nom": "Brighton and Hove Albion",
+          "bookmaker": "Pinnacle",
+          "cote": 2.66
+        },
+        {
+          "nom": "Manchester United",
+          "bookmaker": "Betfair",
+          "cote": 1000.0
+        },
+        {
+          "nom": "Draw",
+          "bookmaker": "Betfair",
+          "cote": 60.0
+        }
+      ]
+    },
     {
       "sport": "Mma · Mixed Martial Arts",
       "match": "Jon Jones vs Francis Ngannou",
